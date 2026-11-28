@@ -42,6 +42,6 @@
       "texte": "4 h 57 — Le chef d'équipe n'a plus de tâche prête : Aucune issue ready. La seule PR ouverte (#78, Docker de production) est en brouillon et bloquée par des fichiers protégés : elle attend la décision d'Ange (Q6), et le plan interdit de la relancer sans nouvelle consigne. #4 attend Ange (a-cadrer)."
     }
   ],
-  "rapporte": false,
+  "rapporte": true,
   "reapprovisionnements": 2
 }
