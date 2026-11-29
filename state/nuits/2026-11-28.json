@@ -42,6 +42,6 @@
       "texte": "3 h 56 — Le chef d'équipe n'a plus de tâche prête : Aucune issue ready. La seule PR ouverte (#78, brouillon) est bloquée : elle touche des fichiers protégés et attend la réponse d Ange (Q6). Q3 et Q4 attendent aussi Ange."
     }
   ],
-  "rapporte": false,
+  "rapporte": true,
   "reapprovisionnements": 2
 }
