@@ -6,6 +6,12 @@
       "run": "46209349166",
       "fin": "2026-11-29T01:07:09+00:00",
       "raison_fin": "plus de tâche prête"
+    },
+    {
+      "debut": "2026-11-29T03:54:43+00:00",
+      "run": "46222422051",
+      "fin": "2026-11-29T03:56:59+00:00",
+      "raison_fin": "plus de tâche prête"
     }
   ],
   "creneaux": [],
@@ -30,6 +36,10 @@
     {
       "quand": "2026-11-29T01:07:09+00:00",
       "texte": "1 h 07 — Le chef d'équipe n'a plus de tâche prête : Aucune issue prête. La seule PR ouverte (#78, Docker de production) est en brouillon et bloquée : elle touche des fichiers protégés et attend la réponse d'Ange (Q6). L'issue #4 attend aussi Ange (à cadrer) et le plan interdit de relancer #78 sans nouvelle consigne."
+    },
+    {
+      "quand": "2026-11-29T03:56:59+00:00",
+      "texte": "3 h 56 — Le chef d'équipe n'a plus de tâche prête : Aucune issue ready. La seule PR ouverte (#78, brouillon) est bloquée : elle touche des fichiers protégés et attend la réponse d Ange (Q6). Q3 et Q4 attendent aussi Ange."
     }
   ],
   "rapporte": false,
