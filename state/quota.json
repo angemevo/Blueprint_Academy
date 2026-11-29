@@ -1,6 +1,6 @@
 {
   "five_hour": {
-    "utilization": 0.05,
+    "utilization": 0.06,
     "resetsAt": 1795932000,
     "status": "allowed"
   },
@@ -10,5 +10,5 @@
     "status": "allowed"
   },
   "status": "allowed",
-  "maj": "2026-11-29T01:06:59+00:00"
+  "maj": "2026-11-29T01:07:09+00:00"
 }

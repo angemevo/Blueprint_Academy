@@ -3,7 +3,9 @@
   "equipes": [
     {
       "debut": "2026-11-29T01:03:52+00:00",
-      "run": "46209349166"
+      "run": "46209349166",
+      "fin": "2026-11-29T01:07:09+00:00",
+      "raison_fin": "plus de tâche prête"
     }
   ],
   "creneaux": [],
@@ -24,6 +26,10 @@
     {
       "quand": "2026-11-29T01:06:59+00:00",
       "texte": "1 h 06 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe de nuit : tout ce qui reste attend une décision de ta part. Aucun message de toi n'est arrivé cette semaine.\n\nTrois points te reviennent. Le plus important est la mise en ligne : l'équipe n'a pas le droit d'écrire deux fichiers de construction, et c'est la dernière pièce technique avant la fin du MVP. Si tu les ajoutes toi-même (la marche à suivre est dans la PR 78), le travail repart tout de suite. Ensuite, la relecture du premier module de leçons débloque les modules suivants. Enfin, la validation des cas de test du moteur de correction demande une vérification "
+    },
+    {
+      "quand": "2026-11-29T01:07:09+00:00",
+      "texte": "1 h 07 — Le chef d'équipe n'a plus de tâche prête : Aucune issue prête. La seule PR ouverte (#78, Docker de production) est en brouillon et bloquée : elle touche des fichiers protégés et attend la réponse d'Ange (Q6). L'issue #4 attend aussi Ange (à cadrer) et le plan interdit de relancer #78 sans nouvelle consigne."
     }
   ],
   "rapporte": false,
