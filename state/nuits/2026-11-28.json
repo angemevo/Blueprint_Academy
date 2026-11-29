@@ -1,0 +1,23 @@
+{
+  "nuit": "2026-11-28",
+  "equipes": [
+    {
+      "debut": "2026-11-29T01:03:52+00:00",
+      "run": "46209349166"
+    }
+  ],
+  "creneaux": [],
+  "merges": [],
+  "incidents": [
+    {
+      "quand": "2026-11-29T01:06:08+00:00",
+      "texte": "1 h 06 — Le chef d'équipe n'a plus de tâche prête : Aucune issue prête : #76 (PR #78 en brouillon) est bloquée en attendant la réponse d'Ange (Q6) et le plan interdit de la relancer ; #4 attend le cadrage d'Ange ; les modules suivants attendent sa validation (Q3). Aucune autre PR ouverte."
+    },
+    {
+      "quand": "2026-11-29T01:06:29+00:00",
+      "texte": "1 h 06 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe cette nuit, et je ne peux rien écrire de plus sans toi. Tout le reste du projet est livré. Il reste trois points qui t'attendent : la mise en ligne (Q6), la relecture du premier module de cours (Q3) et la vérification dans Unreal des cas de test du moteur de correction (Q4). Ce qui débloquerait le plus de travail : ta réponse à Q3, parce que les modules suivants du parcours en dépendent. Pour Q6, il suffit d'ajouter les deux fichiers de construction en suivant la marche à suivre de la proposition en cours (#78)."
+    }
+  ],
+  "rapporte": false,
+  "reapprovisionnements": 1
+}
