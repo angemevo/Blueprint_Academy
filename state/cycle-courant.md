@@ -242,3 +242,7 @@ Revérifié : aucun message d'Ange, seule la PR #78 (brouillon, bloquée) est ou
 ## Réapprovisionnement 2026-11-29
 
 Aucun message d'Ange, seule la PR #78 (brouillon, bloquée) est ouverte. Q3, Q4, Q6 sont à relancer ce jour et ne s'appliquent jamais par défaut. Aucune issue `ready` possible ; plan inchangé.
+
+## Réapprovisionnement 2026-11-29 (second passage)
+
+Revérifié : aucun message d'Ange, seule la PR #78 (brouillon, bloquée) est ouverte. Q3, Q4, Q6 à relancer ce jour, jamais appliquées par défaut. Aucune issue `ready` possible ; plan inchangé.

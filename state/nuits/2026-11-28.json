@@ -16,8 +16,16 @@
     {
       "quand": "2026-11-29T01:06:29+00:00",
       "texte": "1 h 06 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe cette nuit, et je ne peux rien écrire de plus sans toi. Tout le reste du projet est livré. Il reste trois points qui t'attendent : la mise en ligne (Q6), la relecture du premier module de cours (Q3) et la vérification dans Unreal des cas de test du moteur de correction (Q4). Ce qui débloquerait le plus de travail : ta réponse à Q3, parce que les modules suivants du parcours en dépendent. Pour Q6, il suffit d'ajouter les deux fichiers de construction en suivant la marche à suivre de la proposition en cours (#78)."
+    },
+    {
+      "quand": "2026-11-29T01:06:39+00:00",
+      "texte": "1 h 06 — Le chef d'équipe n'a plus de tâche prête : Aucune issue prête n'est jouable : la seule PR ouverte (#78, Docker de production) est en brouillon et bloquée, car elle touche des fichiers protégés et attend la réponse d'Ange (question Q6). Les autres sujets (Q3, Q4, issue #4 à cadrer) attendent aussi Ange. Aucune consigne récente ne change cela."
+    },
+    {
+      "quand": "2026-11-29T01:06:59+00:00",
+      "texte": "1 h 06 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe de nuit : tout ce qui reste attend une décision de ta part. Aucun message de toi n'est arrivé cette semaine.\n\nTrois points te reviennent. Le plus important est la mise en ligne : l'équipe n'a pas le droit d'écrire deux fichiers de construction, et c'est la dernière pièce technique avant la fin du MVP. Si tu les ajoutes toi-même (la marche à suivre est dans la PR 78), le travail repart tout de suite. Ensuite, la relecture du premier module de leçons débloque les modules suivants. Enfin, la validation des cas de test du moteur de correction demande une vérification "
     }
   ],
   "rapporte": false,
-  "reapprovisionnements": 1
+  "reapprovisionnements": 2
 }
