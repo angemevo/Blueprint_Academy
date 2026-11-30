@@ -6,6 +6,12 @@
       "run": "46337209090",
       "fin": "2026-11-30T01:53:44+00:00",
       "raison_fin": "plus de tâche prête"
+    },
+    {
+      "debut": "2026-11-30T04:28:32+00:00",
+      "run": "46353428256",
+      "fin": "2026-11-30T04:30:46+00:00",
+      "raison_fin": "plus de tâche prête"
     }
   ],
   "creneaux": [],
@@ -30,6 +36,10 @@
     {
       "quand": "2026-11-30T01:53:44+00:00",
       "texte": "1 h 53 — Le chef d'équipe n'a plus de tâche prête : Aucune issue prête. La seule PR ouverte (#78, Docker de production) est en brouillon et bloquée : les fichiers de production sont protégés et la décision attend Ange (Q6). Les questions Q3, Q4 et Q6 restent sans réponse."
+    },
+    {
+      "quand": "2026-11-30T04:30:46+00:00",
+      "texte": "4 h 30 — Le chef d'équipe n'a plus de tâche prête : Aucune issue prête. La seule PR ouverte (#78, Docker de production) est en brouillon et bloquée : elle attend la réponse d Ange (Q6). Les questions Q3, Q4 et Q6 attendent aussi Ange."
     }
   ],
   "rapporte": false,
