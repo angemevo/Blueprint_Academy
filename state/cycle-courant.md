@@ -1,15 +1,18 @@
 # Cycle courant
 
-## Plan de la semaine (2026-S48, du 23 au 29 novembre) : pilotage du 2026-11-22
+## Plan de la semaine (2026-S50, du 30 novembre au 6 décembre) : pilotage du 2026-11-30
 
-Aucune réponse d'Ange cette semaine. Quota hebdo à 3 % : pas de limite sur le plan.
+Aucune réponse d'Ange. Quota hebdo à 8 % : pas de limite. Aucune issue `ready` : rien à planifier pour l'équipe cette semaine.
 
-Ordre de traitement :
-1. **#80 « Documentation : retouches après revue (commande dangereuse, état des phases) »** (`ready`, documentation seulement). Dépend de : #79 (mergée).
+Ordre de traitement : (vide)
 
-Bloquée, hors plan : **#76 « Docker de production »** (PR #78 en brouillon) : les Dockerfile de production et .env.example sont protégés ; attend Ange (Q6). Ne pas la relancer sans nouvelle consigne.
-Hors plan : #4 (`a-cadrer`, attend Ange, Q4). Modules suivants du parcours : attendent la validation du premier module (Q3). Pas de type I au MVP.
-Questions en attente d'Ange : Q3, Q4, Q6 (relance 2026-11-29).
+Bloquées, hors plan (ne pas relancer sans nouvelle consigne) :
+- **#76 « Docker de production »** (PR #78 en brouillon) : Dockerfile de production et .env.example protégés ; attend Ange (Q6).
+- **#4 « Moteur de validation de graphe »** (`a-cadrer`) : cas de test à vérifier dans Unreal par Ange (Q4).
+- Modules suivants du parcours (pas d'issue) : attendent la validation du premier module (Q3).
+Pas de type I au MVP.
+
+Questions en attente d'Ange : Q3, Q4, Q6 (relance 2026-12-06). Si Ange répond : Q3 A -> écrire les issues des modules suivants ; Q6 A -> reprendre #76 une fois les fichiers ajoutés.
 
 ## Réapprovisionnement 2026-11-16
 

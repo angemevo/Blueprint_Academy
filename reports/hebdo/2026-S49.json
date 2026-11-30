@@ -1,0 +1,48 @@
+{
+  "semaine": "2026-S49",
+  "meteo": "orange",
+  "en_bref": [
+    "Tout ce que l'équipe pouvait faire seule est terminé : le projet est à 95 % et l'équipe n'a plus de tâche à elle depuis le 24 novembre.",
+    "Les trois dernières pièces attendent toi : relire le premier module de cours, confirmer les cas de test dans Unreal, et ajouter les fichiers de mise en ligne.",
+    "Fin estimée : semaine du 14 décembre, à condition que tes réponses arrivent cette semaine."
+  ],
+  "livre": [
+    {"titre": "Documentation : retouches après revue",
+     "pour_l_utilisateur": "Le guide du projet est corrigé sur deux points signalés à la relecture (avertissement sur une commande dangereuse, état d'avancement des phases). Rien de visible pour les étudiants : cela aide les personnes qui reprendront le projet.",
+     "pr": 82, "issue": 80}
+  ],
+  "en_cours": [
+    {"titre": "Mise en ligne : configuration Docker de production", "etat": "en attente d'Ange"},
+    {"titre": "Correction des exercices de graphe : cas de test à confirmer dans Unreal", "etat": "en attente d'Ange"},
+    {"titre": "Parcours de départ : premier module à relire, modules suivants à écrire", "etat": "en attente d'Ange"}
+  ],
+  "semaine_prochaine": [
+    "Si tu relis et valides le premier module : l'équipe écrit les modules suivants.",
+    "Si les deux fichiers de mise en ligne sont ajoutés : l'équipe termine la configuration et la teste.",
+    "Sans réponse, l'équipe reste en attente : rien d'autre n'est prévu dans le périmètre du MVP."
+  ],
+  "decisions_prises": [],
+  "risques": [
+    {"risque": "L'équipe est à l'arrêt depuis une semaine faute de décision de ta part ; chaque semaine d'attente repousse la fin.",
+     "ce_qu_on_fait": "Les trois questions sont reposées avec une nouvelle date. Seule la réponse à Q3 relance le travail de contenu."},
+    {"risque": "Le contenu pédagogique n'a pas été vérifié dans le vrai Unreal ; une erreur enseignerait un mauvais réflexe.",
+     "ce_qu_on_fait": "Tout ce qui touche à Unreal est marqué « à vérifier dans Unreal » et rien n'est publié sans ton accord."}
+  ],
+  "questions": [
+    {"id": "Q1", "question": "Peux-tu relire le premier module proposé (leçons et exercices) et le valider ?",
+     "contexte": "Le module est écrit mais invisible des étudiants. Les modules suivants et la mise en service du parcours en dépendent. Les points liés à Unreal sont marqués à vérifier.",
+     "options": ["A : tu relis et tu valides ou corriges", "B : on passe d'abord à autre chose"],
+     "recommandation": "A, parce que c'est le plus gros morceau qui reste avant la fin du MVP. Pas d'application par défaut : le contenu ne se publie jamais sans ton accord.",
+     "sans_reponse_le": "2026-12-06"},
+    {"id": "Q2", "question": "Peux-tu confirmer dans Unreal les cas de test de la correction des graphes ?",
+     "contexte": "Ils sont écrits à partir de tes captures, mais seul Unreal peut dire s'ils sont justes.",
+     "options": ["A : tu vérifies et tu confirmes ou corriges", "B : on les garde comme provisoires"],
+     "recommandation": "A, parce que la justesse du contenu est notre risque numéro un. Pas d'application par défaut.",
+     "sans_reponse_le": "2026-12-06"},
+    {"id": "Q3", "question": "Peux-tu ajouter toi-même les deux fichiers de construction de la mise en ligne ?",
+     "contexte": "L'équipe n'a pas le droit d'écrire ces fichiers protégés. Le fichier principal est prêt et la marche à suivre exacte est dans le brouillon #78. Rien ne sera mis en ligne.",
+     "options": ["A : tu ajoutes (ou fais ajouter) les fichiers en suivant la marche à suivre", "B : on laisse la mise en ligne de côté, le MVP se termine sans"],
+     "recommandation": "A, parce que c'est la dernière pièce technique avant la fin du MVP. Pas d'application par défaut.",
+     "sans_reponse_le": "2026-12-06"}
+  ]
+}

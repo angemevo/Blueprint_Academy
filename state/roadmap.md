@@ -50,3 +50,6 @@ Mise à jour : 2026-10-20 (pilotage S43). Lu sur GitHub : issues #1 à #16, PR #
 - Phase 8 (documentation) : livrée (#77, PR #79) ; retouches mineures en #80 (`ready`).
 - Phase 7 (Docker de production) : #76 bloquée, fichiers protégés à ajouter par Ange (Q6) ; PR #78 en brouillon.
 - Phase 5 : modules suivants en attente de la relecture du premier module par Ange (Q3). #4 : cas de test à confirmer dans Unreal (Q4).
+
+## Mise à jour 2026-11-30 (pilotage S49)
+- MVP à 95 %. Phases 1 à 4, 6 et 8 terminées. Phase 5 : premier module en propositions, attend Ange (Q3). Phase 7 : #76 bloquée par les fichiers protégés (Q6). #4 attend la vérification dans Unreal (Q4). Équipe sans tâche prête tant qu'Ange n'a pas répondu.
