@@ -16,8 +16,16 @@
     {
       "quand": "2026-11-30T01:53:09+00:00",
       "texte": "1 h 53 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe cette nuit : tout ce qui reste attend une réponse de ta part. Aucun message de toi n'est arrivé dans le bureau.\n\nTrois décisions débloqueraient le travail. La plus utile est la relecture du premier module du parcours (Q3) : les modules suivants en dépendent. Ensuite, la mise en ligne (Q6) n'attend que l'ajout de deux fichiers protégés par toi. Enfin, la vérification dans Unreal des cas de test du moteur de correction (Q4). Aucune des trois ne s'applique par défaut."
+    },
+    {
+      "quand": "2026-11-30T01:53:19+00:00",
+      "texte": "1 h 53 — Le chef d'équipe n'a plus de tâche prête : Aucune issue prête. La seule PR ouverte (#78, Docker de production) est en brouillon et bloquée : elle attend la réponse d'Ange (Q6). Les questions Q3 et Q4 attendent aussi Ange, et aucune consigne nouvelle ne demande de relancer ces travaux."
+    },
+    {
+      "quand": "2026-11-30T01:53:36+00:00",
+      "texte": "1 h 53 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe cette nuit : tout ce qui pouvait être fait sans toi est livré. Il reste trois points qui attendent ta réponse.\n\nLa décision qui débloquerait le plus : Q6. Si tu ajoutes les deux fichiers de construction pour la mise en ligne (la marche à suivre est dans le brouillon #78), l'équipe termine la dernière pièce technique du MVP. Ta relecture du premier module (Q3) et la vérification des cas de test dans Unreal (Q4) débloqueraient ensuite les modules suivants et le moteur de correction."
     }
   ],
   "rapporte": false,
-  "reapprovisionnements": 1
+  "reapprovisionnements": 2
 }
