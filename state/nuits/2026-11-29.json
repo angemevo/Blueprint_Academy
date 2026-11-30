@@ -1,0 +1,23 @@
+{
+  "nuit": "2026-11-29",
+  "equipes": [
+    {
+      "debut": "2026-11-30T01:50:32+00:00",
+      "run": "46337209090"
+    }
+  ],
+  "creneaux": [],
+  "merges": [],
+  "incidents": [
+    {
+      "quand": "2026-11-30T01:52:49+00:00",
+      "texte": "1 h 52 — Le chef d'équipe n'a plus de tâche prête : Aucune issue prête. La seule PR ouverte (#78, Docker de production) est en brouillon et bloquée : elle attend la réponse d'Ange (Q6). Les autres tâches attendent aussi Ange (Q3, Q4)."
+    },
+    {
+      "quand": "2026-11-30T01:53:09+00:00",
+      "texte": "1 h 53 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe cette nuit : tout ce qui reste attend une réponse de ta part. Aucun message de toi n'est arrivé dans le bureau.\n\nTrois décisions débloqueraient le travail. La plus utile est la relecture du premier module du parcours (Q3) : les modules suivants en dépendent. Ensuite, la mise en ligne (Q6) n'attend que l'ajout de deux fichiers protégés par toi. Enfin, la vérification dans Unreal des cas de test du moteur de correction (Q4). Aucune des trois ne s'applique par défaut."
+    }
+  ],
+  "rapporte": false,
+  "reapprovisionnements": 1
+}
