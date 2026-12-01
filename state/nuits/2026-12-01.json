@@ -3,7 +3,9 @@
   "equipes": [
     {
       "debut": "2026-12-01T20:52:17+00:00",
-      "run": "46741126888"
+      "run": "46741126888",
+      "fin": "2026-12-01T20:55:19+00:00",
+      "raison_fin": "plus de tâche prête"
     }
   ],
   "creneaux": [],
@@ -24,6 +26,10 @@
     {
       "quand": "2026-12-01T20:55:09+00:00",
       "texte": "20 h 55 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe cette nuit, et rien ne peut l'être sans toi. Les tâches qui restent attendent toutes une décision de ta part. Aucune réponse n'est arrivée dans ton bureau.\n\nLa décision qui débloquerait le plus de travail est la relecture du premier module du parcours : une fois validé, l'équipe peut écrire les modules suivants. Ajouter les deux fichiers de mise en ligne permettrait aussi de terminer la dernière pièce technique du projet."
+    },
+    {
+      "quand": "2026-12-01T20:55:19+00:00",
+      "texte": "20 h 55 — Le chef d'équipe n'a plus de tâche prête : Aucune issue prête. La seule PR ouverte (#78, Docker de production) est en brouillon et bloquée : elle attend la réponse d'Ange à la question Q6 (fichiers protégés). Les questions Q3 et Q4 attendent aussi Ange."
     }
   ],
   "rapporte": false,
