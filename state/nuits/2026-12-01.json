@@ -1,0 +1,23 @@
+{
+  "nuit": "2026-12-01",
+  "equipes": [
+    {
+      "debut": "2026-12-01T20:52:17+00:00",
+      "run": "46741126888"
+    }
+  ],
+  "creneaux": [],
+  "merges": [],
+  "incidents": [
+    {
+      "quand": "2026-12-01T20:54:19+00:00",
+      "texte": "20 h 54 — Le chef d'équipe n'a plus de tâche prête : Aucune issue ready. La seule PR ouverte (#78, brouillon) est bloquée : fichiers protégés, elle attend la réponse d Ange (Q6). #4 reste à cadrer (Q4) et les modules suivants attendent Q3."
+    },
+    {
+      "quand": "2026-12-01T20:54:38+00:00",
+      "texte": "20 h 54 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe cette nuit : tout le travail restant attend une décision de ta part, et tu n'as pas encore répondu.\n\nTa réponse qui débloquerait le plus de travail : la relecture du premier module de cours (Q3). Dès que tu la valides, l'équipe écrit les modules suivants. Viennent ensuite l'ajout des deux fichiers de mise en ligne (Q6) et la vérification des cas de test dans Unreal (Q4)."
+    }
+  ],
+  "rapporte": false,
+  "reapprovisionnements": 1
+}
