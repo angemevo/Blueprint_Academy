@@ -261,3 +261,7 @@ Revérifié : aucun message d'Ange, aucune issue `ready`. Seules #76 (bloquée, 
 ## Réapprovisionnement 2026-12-01
 
 Aucun message d'Ange. Seules #76 (bloquée, Q6), #4 (`a-cadrer`) et le bureau sont ouvertes. Q3, Q4, Q6 attendent Ange (relance 2026-12-06). Aucune issue `ready` possible ; plan inchangé.
+
+## Réapprovisionnement 2026-12-01 (second passage)
+
+Revérifié : aucun message d'Ange dans le bureau, seule la PR #78 (brouillon, bloquée) est ouverte. Q3, Q4, Q6 attendent Ange (relance 2026-12-06). Aucune issue `ready` possible ; plan inchangé.

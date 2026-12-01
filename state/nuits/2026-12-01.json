@@ -16,8 +16,16 @@
     {
       "quand": "2026-12-01T20:54:38+00:00",
       "texte": "20 h 54 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe cette nuit : tout le travail restant attend une décision de ta part, et tu n'as pas encore répondu.\n\nTa réponse qui débloquerait le plus de travail : la relecture du premier module de cours (Q3). Dès que tu la valides, l'équipe écrit les modules suivants. Viennent ensuite l'ajout des deux fichiers de mise en ligne (Q6) et la vérification des cas de test dans Unreal (Q4)."
+    },
+    {
+      "quand": "2026-12-01T20:54:48+00:00",
+      "texte": "20 h 54 — Le chef d'équipe n'a plus de tâche prête : Aucune issue prête (étiquette ready) et aucune PR à relire ou à corriger. La seule PR ouverte (#78, Docker de production) est en brouillon et bloquée par l'accord d'Ange (Q6) ; #4 attend aussi Ange (Q4)."
+    },
+    {
+      "quand": "2026-12-01T20:55:09+00:00",
+      "texte": "20 h 55 — l'organisateur a préparé la suite : Rien n'est prêt pour l'équipe cette nuit, et rien ne peut l'être sans toi. Les tâches qui restent attendent toutes une décision de ta part. Aucune réponse n'est arrivée dans ton bureau.\n\nLa décision qui débloquerait le plus de travail est la relecture du premier module du parcours : une fois validé, l'équipe peut écrire les modules suivants. Ajouter les deux fichiers de mise en ligne permettrait aussi de terminer la dernière pièce technique du projet."
     }
   ],
   "rapporte": false,
-  "reapprovisionnements": 1
+  "reapprovisionnements": 2
 }
