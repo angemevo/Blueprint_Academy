@@ -438,6 +438,16 @@
       "debut": "2026-12-04T04:07:23+00:00",
       "minutes_reelles": 1,
       "journal": "2026-12-04_0407-creneau-30-auto-auto.jsonl"
+    },
+    {
+      "n": 31,
+      "type": "auto",
+      "cible": "auto",
+      "titre": "tâche prioritaire",
+      "minutes": 60,
+      "pourquoi": "planning de secours",
+      "statut": "a_faire",
+      "tentatives": 0
     }
   ],
   "merges": [],
@@ -621,6 +631,10 @@
     {
       "quand": "2026-12-04T04:07:26+00:00",
       "texte": "4 h 07 — Créneau 30 (auto) : erreur de la session (code 1), deuxième fois. Tâche mise de côté pour l'organisateur ; l'équipe passe à la suivante."
+    },
+    {
+      "quand": "2026-12-04T04:07:33+00:00",
+      "texte": "4 h 07 — le planning du chef d'équipe était illisible (session interrompue) : l'équipe continue avec un créneau au choix du chef."
     }
   ],
   "rapporte": false,
