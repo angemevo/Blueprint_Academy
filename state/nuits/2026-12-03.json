@@ -12,6 +12,10 @@
       "run": "47215512807",
       "fin": "2026-12-03T22:21:32+00:00",
       "raison_fin": "planning épuisé"
+    },
+    {
+      "debut": "2026-12-04T04:03:57+00:00",
+      "run": "47263688731"
     }
   ],
   "creneaux": [
@@ -350,6 +354,16 @@
       "debut": "2026-12-03T22:21:24+00:00",
       "minutes_reelles": 1,
       "journal": "2026-12-03_2221-creneau-24-auto-auto.jsonl"
+    },
+    {
+      "n": 25,
+      "type": "auto",
+      "cible": "auto",
+      "titre": "tâche prioritaire",
+      "minutes": 60,
+      "pourquoi": "planning de secours",
+      "statut": "a_faire",
+      "tentatives": 0
     }
   ],
   "merges": [],
@@ -497,6 +511,10 @@
     {
       "quand": "2026-12-03T22:21:27+00:00",
       "texte": "22 h 21 — Créneau 24 (auto) : erreur de la session (code 1), deuxième fois. Tâche mise de côté pour l'organisateur ; l'équipe passe à la suivante."
+    },
+    {
+      "quand": "2026-12-04T04:06:11+00:00",
+      "texte": "4 h 06 — le planning du chef d'équipe était illisible (session interrompue) : l'équipe continue avec un créneau au choix du chef."
     }
   ],
   "rapporte": false,
