@@ -56,9 +56,12 @@
       "titre": "tâche prioritaire",
       "minutes": 60,
       "pourquoi": "planning de secours",
-      "statut": "a_faire",
-      "tentatives": 1,
-      "dernier_probleme": "erreur de la session (code 1)"
+      "statut": "bloque",
+      "tentatives": 2,
+      "dernier_probleme": "erreur de la session (code 1)",
+      "debut": "2026-12-09T04:38:31+00:00",
+      "minutes_reelles": 1,
+      "journal": "2026-12-09_0438-creneau-4-auto-auto.jsonl"
     }
   ],
   "merges": [],
@@ -82,6 +85,10 @@
     {
       "quand": "2026-12-09T04:38:19+00:00",
       "texte": "4 h 38 — Créneau 3 (auto) : erreur de la session (code 1). Le chef d'équipe le relance une fois."
+    },
+    {
+      "quand": "2026-12-09T04:38:34+00:00",
+      "texte": "4 h 38 — Créneau 4 (auto) : erreur de la session (code 1), deuxième fois. Tâche mise de côté pour l'organisateur ; l'équipe passe à la suivante."
     }
   ],
   "rapporte": false,
