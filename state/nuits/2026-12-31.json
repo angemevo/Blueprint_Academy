@@ -62,6 +62,16 @@
       "debut": "2027-01-01T01:17:52+00:00",
       "minutes_reelles": 1,
       "journal": "2027-01-01_0117-creneau-4-auto-auto.jsonl"
+    },
+    {
+      "n": 5,
+      "type": "auto",
+      "cible": "auto",
+      "titre": "tâche prioritaire",
+      "minutes": 60,
+      "pourquoi": "planning de secours",
+      "statut": "a_faire",
+      "tentatives": 0
     }
   ],
   "merges": [],
@@ -89,6 +99,10 @@
     {
       "quand": "2027-01-01T01:17:55+00:00",
       "texte": "1 h 17 — Créneau 4 (auto) : erreur de la session (code 1), deuxième fois. Tâche mise de côté pour l'organisateur ; l'équipe passe à la suivante."
+    },
+    {
+      "quand": "2027-01-01T01:18:02+00:00",
+      "texte": "1 h 18 — le planning du chef d'équipe était illisible (session interrompue) : l'équipe continue avec un créneau au choix du chef."
     }
   ],
   "rapporte": false,
