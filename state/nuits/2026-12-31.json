@@ -154,8 +154,23 @@
       "titre": "tâche prioritaire",
       "minutes": 60,
       "pourquoi": "planning de secours",
+      "statut": "echec",
+      "tentatives": 1,
+      "debut": "2027-01-01T01:19:29+00:00",
+      "minutes_reelles": 1,
+      "journal": "2027-01-01_0119-creneau-11-auto-auto.jsonl",
+      "dernier_probleme": "erreur de la session (code 1)"
+    },
+    {
+      "n": 12,
+      "type": "auto",
+      "cible": "auto",
+      "titre": "tâche prioritaire",
+      "minutes": 60,
+      "pourquoi": "planning de secours",
       "statut": "a_faire",
-      "tentatives": 0
+      "tentatives": 1,
+      "dernier_probleme": "erreur de la session (code 1)"
     }
   ],
   "merges": [],
@@ -223,6 +238,10 @@
     {
       "quand": "2027-01-01T01:19:26+00:00",
       "texte": "1 h 19 — le planning du chef d'équipe était illisible (session interrompue) : l'équipe continue avec un créneau au choix du chef."
+    },
+    {
+      "quand": "2027-01-01T01:19:31+00:00",
+      "texte": "1 h 19 — Créneau 11 (auto) : erreur de la session (code 1). Le chef d'équipe le relance une fois."
     }
   ],
   "rapporte": false,
